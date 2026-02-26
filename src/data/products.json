@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Black T-Shirt",
+    "category": "men",
+    "description": "Premium cotton black t-shirt",
+    "price": 999,
+    "discountedPrice": 699,
+    "quantity": 10,
+    "rating": 4.5,
+    "badge": "SALE",
+    "images": [{ "imageUrl": "https://images.pexels.com/photos/428338/pexels-photo-428338.jpeg" }]
+  },
+  {
+    "id": 2,
+    "name": "White Casual Shirt",
+    "category": "men",
+    "description": "Slim fit white casual shirt",
+    "price": 1499,
+    "discountedPrice": 1199,
+    "quantity": 8,
+    "rating": 4.2,
+    "badge": "NEW",
+    "images": [{ "imageUrl": "https://images.pexels.com/photos/1040945/pexels-photo-1040945.jpeg" }]
+  },
+  {
+    "id": 3,
+    "name": "Men Denim Jacket",
+    "category": "men",
+    "description": "Classic blue denim jacket",
+    "price": 2999,
+    "discountedPrice": 2499,
+    "quantity": 5,
+    "rating": 4.8,
+    "badge": "SALE",
+    "images": [{ "imageUrl": "https://images.pexels.com/photos/532588/pexels-photo-532588.jpeg" }]
+  },
+  {
+    "id": 4,
+    "name": "Women Summer Dress",
+    "category": "women",
+    "description": "Elegant floral summer dress",
+    "price": 2499,
+    "discountedPrice": 1999,
+    "quantity": 6,
+    "rating": 4.6,
+    "badge": "NEW",
+    "images": [{ "imageUrl": "https://images.pexels.com/photos/1488463/pexels-photo-1488463.jpeg" }]
+  },
+  {
+    "id": 5,
+    "name": "Women Kurti",
+    "category": "women",
+    "description": "Traditional cotton printed kurti",
+    "price": 1299,
+    "discountedPrice": 999,
+    "quantity": 12,
+    "rating": 4.1,
+    "badge": "SALE",
+    "images": [{ "imageUrl": "https://images.pexels.com/photos/6311387/pexels-photo-6311387.jpeg" }]
+  },
+  {
+    "id": 6,
+    "name": "Women Handbag",
+    "category": "accessories",
+    "description": "Premium leather handbag",
+    "price": 3499,
+    "discountedPrice": 2999,
+    "quantity": 9,
+    "rating": 4.7,
+    "badge": "NEW",
+    "images": [{ "imageUrl": "https://images.pexels.com/photos/19090/pexels-photo.jpg" }]
+  },
+  {
+    "id": 7,
+    "name": "Stylish Sunglasses",
+    "category": "accessories",
+    "description": "UV protected fashion sunglasses",
+    "price": 1999,
+    "discountedPrice": 1499,
+    "quantity": 15,
+    "rating": 4.4,
+    "badge": "SALE",
+    "images": [{ "imageUrl": "https://images.pexels.com/photos/46710/pexels-photo-46710.jpeg" }]
+  },
+  {
+    "id": 8,
+    "name": "Classic Watch",
+    "category": "accessories",
+    "description": "Elegant stainless steel wrist watch",
+    "price": 4999,
+    "discountedPrice": 4499,
+    "quantity": 4,
+    "rating": 4.9,
+    "badge": "NEW",
+    "images": [{ "imageUrl": "https://images.pexels.com/photos/277390/pexels-photo-277390.jpeg" }]
+  },
+  {
+    "id": 9,
+    "name": "Kids Hoodie",
+    "category": "kids",
+    "description": "Warm winter hoodie for kids",
+    "price": 1599,
+    "discountedPrice": 1299,
+    "quantity": 7,
+    "rating": 4.3,
+    "badge": "SALE",
+    "images": [{ "imageUrl": "https://images.pexels.com/photos/994517/pexels-photo-994517.jpeg" }]
+  },
+  {
+    "id": 10,
+    "name": "Kids Jacket",
+    "category": "kids",
+    "description": "Comfortable winter jacket",
+    "price": 1999,
+    "discountedPrice": 1599,
+    "quantity": 5,
+    "rating": 4.0,
+    "badge": "NEW",
+    "images": [{ "imageUrl": "https://images.pexels.com/photos/3662667/pexels-photo-3662667.jpeg" }]
+  }
+]
